@@ -1,0 +1,7 @@
+{
+  "theme": "dark",
+  "scrollback": 10000,
+  "closeOnExit": true,
+  "shutdownOnClose": true,
+  "macOptionIsMeta": true
+}
